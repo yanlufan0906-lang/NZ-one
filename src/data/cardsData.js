@@ -1,0 +1,62 @@
+export const cards = [
+  {
+    id: 'card-1',
+    name: 'Marketing Team Card',
+    holder: 'Sarah Johnson',
+    number: '4532 **** **** 1234',
+    last4: '1234',
+    type: 'Physical Card',
+    currency: 'USD',
+    monthlyLimit: 10000,
+    spentThisMonth: 6500,
+    remaining: 3500,
+    onlinePayments: true,
+    status: 'Active',
+    theme: 'dark'
+  },
+  {
+    id: 'card-2',
+    name: 'AWS Services',
+    holder: 'Tech Department',
+    number: '5412 **** **** 5678',
+    last4: '5678',
+    type: 'Virtual Card',
+    currency: 'USD',
+    monthlyLimit: 25000,
+    spentThisMonth: 18250,
+    remaining: 6750,
+    onlinePayments: true,
+    status: 'Active',
+    theme: 'dark'
+  },
+  {
+    id: 'card-3',
+    name: 'Travel Expenses',
+    holder: 'Michael Chen',
+    number: '4916 **** **** 9012',
+    last4: '9012',
+    type: 'Physical Card',
+    currency: 'USD',
+    monthlyLimit: 15000,
+    spentThisMonth: 2100,
+    remaining: 12900,
+    onlinePayments: false,
+    status: 'Frozen',
+    theme: 'muted'
+  },
+  {
+    id: 'card-4',
+    name: 'Office Supplies',
+    holder: 'Operations Team',
+    number: '5234 **** **** 3456',
+    last4: '3456',
+    type: 'Virtual Card',
+    currency: 'USD',
+    monthlyLimit: 5000,
+    spentThisMonth: 3200,
+    remaining: 1800,
+    onlinePayments: true,
+    status: 'Active',
+    theme: 'dark'
+  }
+];
